@@ -1,0 +1,4 @@
+
+Project Name: Student Registration Website
+Created Using: HTML, CSS, JavaScript
+Purpose: Learning Web Development and GitHub
